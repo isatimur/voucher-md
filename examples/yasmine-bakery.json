@@ -1,0 +1,28 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/voucher-md/main/schema/voucher-md.schema.json",
+  "business": {
+    "name": "فرن الياسمين",
+    "address": "شارع الياسمين ١٢، حي النخيل",
+    "contact": "hello@yasmine-bakery.example · +971 50 000 0000"
+  },
+  "voucher": {
+    "type": "amount",
+    "value": 100,
+    "currency": "AED",
+    "locale": "ar-AE",
+    "description": "للخبز والحلويات وكعك المناسبات."
+  },
+  "expiry": "2027-05-15",
+  "terms": "تُستخدم في الفرن فقط. لا تُستبدل بالنقد.",
+  "recipients": [
+    { "to": "ليلى", "from": "أمك", "message": "عيد ميلاد سعيد يا حبيبتي. اختاري أجمل كعكة." },
+    { "to": "خالد العلي", "from": "زملاء العمل", "message": "شكرًا على كل جهدك هذا العام." },
+    { "to": "أم سامي", "from": "الجيران", "message": "مع الشكر والمحبة." },
+    { "to": "نورة", "from": "سلمى", "message": "مبروك المولود الجديد!" },
+    { "to": "يوسف", "from": "جدّك", "message": "تفضّل، حلويات على ذوقك." },
+    { "to": "ريم وأحمد", "from": "العائلة", "message": "ألف مبروك. بالهناء والسعادة." }
+  ],
+  "codes": { "prefix": "YAS", "seed": "yasmine-eid-batch" },
+  "theme": "foil",
+  "lang": "ar"
+}

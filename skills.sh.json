@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Voucher",
+      "description": "Make gift vouchers with unique codes for your shop, café or studio, and keep a list of who redeemed what.",
+      "skills": ["voucher-md"]
+    }
+  ]
+}

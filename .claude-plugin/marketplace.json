@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "voucher-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Make gift vouchers with unique codes for your shop, café or studio, and keep a list of who redeemed what. Install via /plugin marketplace add isatimur/voucher-md or npx skills add isatimur/voucher-md.",
+  "plugins": [
+    {
+      "name": "voucher-md",
+      "source": "./",
+      "description": "voucher-md skill: shop details → JSON → validate → theme previews → print-ready vouchers, a register and a till page.",
+      "homepage": "https://isatimur.github.io/voucher-md/",
+      "license": "MIT",
+      "keywords": ["voucher", "gift-card", "print", "agent-skill"]
+    }
+  ]
+}

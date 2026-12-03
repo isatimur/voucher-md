@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Voucher social preview</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&amp;family=Instrument+Sans:wght@500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { background: #0e1430; color: #fff; font-family: "Instrument Sans", system-ui, sans-serif; position: relative; }
+  .glow { position: absolute; right: -200px; bottom: -300px; width: 900px; height: 900px; border-radius: 50%; background: radial-gradient(circle, rgba(214,255,61,.2), transparent 62%); }
+  .copy { position: absolute; left: 70px; top: 0; bottom: 0; width: 560px; display: flex; flex-direction: column; justify-content: center; gap: 24px; }
+  .name { font: 500 24px/1 "JetBrains Mono", ui-monospace, monospace; color: #d6ff3d; letter-spacing: .04em; }
+  h1 { font: 800 70px/.98 "Bricolage Grotesque", system-ui, sans-serif; letter-spacing: -.035em; }
+  h1 em { font-style: normal; background: #d6ff3d; color: #0e1430; padding: 0 .1em; border-radius: .1em; }
+  p { font-size: 27px; line-height: 1.35; color: #c9cde6; max-width: 480px; }
+  .tags { font: 500 19px/1 "JetBrains Mono", ui-monospace, monospace; display: flex; gap: 14px; margin-top: 4px; }
+  .tags span { border: 2px solid rgba(255,255,255,.4); padding: 9px 12px; border-radius: 999px; }
+  img { position: absolute; width: 560px; border-radius: 4px; box-shadow: 0 30px 60px rgba(0,0,0,.5); }
+  .a { right: -40px; top: 40px; transform: rotate(4deg); }
+  .b { right: 20px; top: 215px; transform: rotate(-4deg); z-index: 2; }
+  .c { right: -60px; top: 390px; transform: rotate(2deg); z-index: 3; }
+</style>
+</head>
+<body>
+  <div class="glow"></div>
+  <div class="copy">
+    <div class="name">voucher-md</div>
+    <h1>Gift vouchers with <em>unique codes</em></h1>
+    <p>For your shop, café or studio. With a list of who redeemed what.</p>
+    <div class="tags"><span>agent skill</span><span>zero-dep CLI</span><span>MIT</span></div>
+  </div>
+  <img class="a" src="../../site/shots/kraft-dl.jpg" alt="">
+  <img class="b" src="../../site/shots/foil-dl.jpg" alt="">
+  <img class="c" src="../../site/shots/bright-dl.jpg" alt="">
+</body>
+</html>

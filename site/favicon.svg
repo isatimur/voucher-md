@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>voucher-md</title>
+  <rect width="64" height="64" rx="14" fill="#0e1430"/>
+  <path d="M10 20a4 4 0 0 1 4-4h36a4 4 0 0 1 4 4v7a5 5 0 0 0 0 10v7a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4v-7a5 5 0 0 0 0-10z" fill="#d6ff3d"/>
+  <path d="M40 18v28" stroke="#0e1430" stroke-width="2.5" stroke-dasharray="3.5 3.5"/>
+  <path d="M17 28h16M17 35h12" stroke="#0e1430" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

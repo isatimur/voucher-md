@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/voucher-md/main/schema/voucher-md.schema.json",
+  "business": {
+    "name": "Kiln & Clay Studio",
+    "address": "12 Cobblers Row, Eastholm",
+    "contact": "hello@kilnandclay.example · 07700 900123"
+  },
+  "voucher": {
+    "type": "experience",
+    "value": "One wheel-throwing class",
+    "description": "Two hours at the wheel. Clay is provided."
+  },
+  "expiry": "2027-06-30",
+  "terms": "Book at least 48 hours ahead. Cannot be exchanged for cash.",
+  "recipients": [
+    { "to": "Maya", "from": "Dad", "message": "You said you wanted to try the wheel. Here is your chance. Bring something old to wear." },
+    { "to": "Tomás Ribeiro", "from": "Ines and Paulo", "message": "Happy birthday! Make us a bowl." },
+    { "to": "Priya", "from": "The Thursday group", "message": "Thank you for a brilliant year of book club." },
+    { "to": "Mr and Mrs Okafor", "from": "Chidi", "message": "Happy anniversary. Go and get muddy together." },
+    { "to": "Leo", "from": "Grandma", "message": "A little bit of mess is good for you." },
+    { "to": "Sunniva", "from": "Everyone at the office", "message": "Congratulations on the new job!" }
+  ],
+  "codes": { "prefix": "KILN", "seed": "kiln-and-clay-spring-batch" },
+  "theme": "gallery",
+  "lang": "en-GB"
+}

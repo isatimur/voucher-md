@@ -1,0 +1,21 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/voucher-md/main/schema/voucher-md.schema.json",
+  "business": {
+    "name": "Marginalia Books & Coffee",
+    "address": "88 Alder Street, Brindlewood",
+    "contact": "hello@marginalia.example · 555-0142"
+  },
+  "voucher": {
+    "type": "amount",
+    "value": 25,
+    "currency": "USD",
+    "locale": "en-US",
+    "description": "For books, coffee and cake."
+  },
+  "expiry": "none",
+  "terms": "Valid in the shop and the café. One voucher per visit. No cash back.",
+  "recipients": "marginalia-guests.csv",
+  "codes": { "prefix": "MARG", "seed": "marginalia-autumn-run" },
+  "theme": "kraft",
+  "lang": "en-US"
+}

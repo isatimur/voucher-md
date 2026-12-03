@@ -1,0 +1,20 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/voucher-md/main/schema/voucher-md.schema.json",
+  "business": {
+    "name": "Boulder Barn Climbing",
+    "address": "Unit 3, Hayloft Yard, Westmere",
+    "contact": "play@boulderbarn.example · 07700 900456"
+  },
+  "voucher": {
+    "type": "percent",
+    "value": 20,
+    "title": "Climbing voucher",
+    "description": "Off a junior ten-visit pass."
+  },
+  "expiry": "2027-02-28",
+  "terms": "Juniors aged 5 to 15. One voucher per family. Show it at the desk.",
+  "count": 12,
+  "codes": { "prefix": "BARN", "seed": "boulder-barn-half-term" },
+  "theme": "bright",
+  "lang": "en-GB"
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/voucher-md/main/schema/voucher-md.schema.json",
+  "business": {
+    "name": "Spa Água Mansa",
+    "address": "Rua das Fontes 21, Vila Serena",
+    "contact": "ola@aguamansa.example · +351 210 000 000"
+  },
+  "voucher": {
+    "type": "amount",
+    "value": 60,
+    "currency": "EUR",
+    "locale": "pt-PT",
+    "description": "Para uma massagem ou um tratamento facial."
+  },
+  "expiry": "2027-03-31",
+  "terms": "Marcação prévia obrigatória. Não é reembolsável em dinheiro.",
+  "recipients": [
+    { "to": "Rita", "from": "Os teus pais", "message": "Feliz aniversário! Um dia só para ti, sem pressas." },
+    { "to": "Catarina Mendes", "from": "João", "message": "Obrigado por tudo este ano. Descansa um bocadinho." },
+    { "to": "Mãe", "from": "Beatriz e Tiago", "message": "Para o Dia da Mãe. Vais merecer cada minuto." },
+    { "to": "Dona Amélia", "from": "Os vizinhos do 3.º esquerdo", "message": "Com gratidão pela sua simpatia." },
+    { "to": "Sofia", "from": "As amigas da ioga", "message": "Parabéns pela nova casa!" }
+  ],
+  "codes": { "prefix": "AGUA", "seed": "agua-mansa-primavera" },
+  "theme": "calm",
+  "lang": "pt-PT"
+}

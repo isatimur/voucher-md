@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en-GB" dir="ltr" data-fit="ok">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Boulder Barn Climbing · Till</title>
+<style>
+:root{--bg:#f6f5f1;--ink:#17181b;--accent:#1f5fbf;--muted:#5c5f66;--card:#fff;--line:#d9d7d0;--ok:#16794a;--warn:#a15c00;--bad:#b3261e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 system-ui,-apple-system,"Segoe UI","Noto Naskh Arabic",sans-serif}
+header{background:var(--accent);color:#fff;padding:18px 20px}
+header h1{margin:0;font-size:20px;line-height:1.2}
+header p{margin:2px 0 0;opacity:.85;font-size:14px}
+main{max-width:640px;margin:0 auto;padding:20px 16px 48px}
+form{display:flex;gap:8px}
+input[type=text]{flex:1;min-width:0;font:600 22px/1.2 ui-monospace,"SF Mono",Menlo,Consolas,monospace;letter-spacing:.06em;text-transform:uppercase;padding:14px 14px;border:2px solid var(--ink);border-radius:8px;background:#fff;direction:ltr;text-align:start}
+button{font:600 16px/1 inherit;font-family:inherit;padding:14px 18px;border-radius:8px;border:2px solid var(--ink);background:var(--ink);color:#fff;cursor:pointer}
+button.quiet{background:#fff;color:var(--ink)}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hint{color:var(--muted);font-size:14px;margin:8px 2px 16px}
+#result{min-height:2px}
+.card{background:var(--card);border:1px solid var(--line);border-inline-start:8px solid var(--muted);border-radius:8px;padding:16px 18px;margin:0 0 16px}
+.card.ok{border-inline-start-color:var(--ok)}.card.warn{border-inline-start-color:var(--warn)}.card.bad{border-inline-start-color:var(--bad)}
+.card .status{font-weight:700;font-size:19px}
+.card.ok .status{color:var(--ok)}.card.warn .status{color:var(--warn)}.card.bad .status{color:var(--bad)}
+.card dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:12px 0 4px}
+.card dt{color:var(--muted);font-size:14px}.card dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+.card .acts{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin:8px 0 4px}.bar i{display:block;height:100%;background:var(--accent);width:0}
+h2{font-size:16px;margin:28px 0 8px}
+ul{list-style:none;padding:0;margin:0}
+li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+li code{font:600 14px ui-monospace,Menlo,Consolas,monospace;direction:ltr;unicode-bidi:isolate}
+li span{color:var(--muted);text-align:end}
+.tools{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.note{color:var(--muted);font-size:13px;margin-top:14px}
+.warnbar{background:#fff1d6;border:1px solid #e3b85c;border-radius:8px;padding:10px 12px;margin:0 0 14px;font-size:14px}
+
+:root{--accent:#2748ff}header{color:#fff}</style>
+</head>
+<body>
+<header><h1 dir="auto">Boulder Barn Climbing · Till</h1><p dir="auto">Climbing voucher · 20% off</p></header>
+<main>
+<div id="nostore" class="warnbar" hidden>This browser cannot save marks. They will be lost when you close the page.</div>
+<form id="form" autocomplete="off"><input id="code" type="text" inputmode="text" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="Code" placeholder="XXXX-XXXX-XXXX-XXXX"><button type="submit">Check</button><button type="button" class="quiet" id="clear">Clear</button></form>
+<p class="hint">Type the code from the voucher. Spaces and dashes do not matter.</p>
+<div id="result" aria-live="polite"></div>
+<h2>Redeemed so far</h2>
+<p id="count"></p><div class="bar" aria-hidden="true"><i id="fill"></i></div>
+<ul id="done"></ul>
+<div class="tools"><button type="button" class="quiet" id="export">Download redeemed list (CSV)</button><button type="button" class="quiet" id="reset">Clear all marks</button></div>
+<p class="note">Marks are saved on this device only.</p>
+</main>
+<script type="application/json" id="till-data">{"id":"3b4158600ca3","locale":"en-GB","labels":{"tillTitle":"Till","tillHint":"Type the code from the voucher. Spaces and dashes do not matter.","check":"Check","clear":"Clear","valid":"Valid. Not redeemed yet.","notFound":"This code is not in the list of vouchers issued here.","alreadyRedeemed":"Already redeemed on","expiredOn":"Expired on","redeem":"Mark as redeemed","redeemAnyway":"Redeem anyway","undo":"Undo","justRedeemed":"Marked as redeemed.","progress":"{n} of {total} redeemed","redeemedList":"Redeemed so far","nothingYet":"Nothing redeemed yet.","exportCsv":"Download redeemed list (CSV)","reset":"Clear all marks","resetConfirm":"Clear every redeemed mark on this device? This cannot be undone.","noStorage":"This browser cannot save marks. They will be lost when you close the page.","deviceNote":"Marks are saved on this device only.","code":"Code","to":"To","from":"From","value":"Value","expires":"Expires"},"valueLine":"20% off","expiry":"2027-02-28","expiryDate":"2027-02-28","expiryLine":"Valid until 28 February 2027","vouchers":[{"n":1,"code":"BARN-5BZD-5Q9T-Y3FS","to":"","from":""},{"n":2,"code":"BARN-9FH2-KFAW-WGHA","to":"","from":""},{"n":3,"code":"BARN-GLT3-QHK5-7SU4","to":"","from":""},{"n":4,"code":"BARN-EUV3-SEAV-XFE2","to":"","from":""},{"n":5,"code":"BARN-KCZ9-A7UX-86Y7","to":"","from":""},{"n":6,"code":"BARN-Q5J3-TX98-UHLG","to":"","from":""},{"n":7,"code":"BARN-TYDA-7CDV-GMS4","to":"","from":""},{"n":8,"code":"BARN-7X47-T7LA-NNJQ","to":"","from":""},{"n":9,"code":"BARN-PZ8T-3PLQ-HZCD","to":"","from":""},{"n":10,"code":"BARN-FE7X-UYNN-RUVQ","to":"","from":""},{"n":11,"code":"BARN-VVGW-M6EH-MRE6","to":"","from":""},{"n":12,"code":"BARN-ZNJR-SHU6-4V8X","to":"","from":""}]}</script>
+<script>(function(){
+var D=JSON.parse(document.getElementById('till-data').textContent);
+var L=D.labels,KEY='voucher-md:'+D.id,store=null,mem={};
+try{localStorage.setItem(KEY+':t','1');localStorage.removeItem(KEY+':t');store=localStorage;}catch(e){}
+var $=function(id){return document.getElementById(id);};
+function norm(s){return String(s||'').toUpperCase().replace(/[^A-Z0-9]/g,'');}
+function load(){if(!store)return mem;try{return JSON.parse(store.getItem(KEY)||'{}')||{};}catch(e){return {};}}
+function save(m){if(store){store.setItem(KEY,JSON.stringify(m));}else{mem=m;}}
+var byCode={};D.vouchers.forEach(function(v){byCode[norm(v.code)]=v;});
+function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;}
+function when(iso){try{return new Date(iso).toLocaleString(D.locale);}catch(e){return iso;}}
+function today(){var d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
+function row(dl,k,v){if(!v)return;dl.appendChild(el('dt',0,k));dl.appendChild(el('dd',0,v));}
+var current=null;
+function show(){
+  var res=$('result');res.textContent='';
+  var typed=norm($('code').value);
+  if(!typed){return;}
+  var v=byCode[typed],m=load();
+  var card=el('div','card');res.appendChild(card);
+  if(!v){card.className='card bad';card.appendChild(el('div','status',L.notFound));current=null;return;}
+  current=v;
+  var done=m[norm(v.code)];
+  var expired=D.expiry!=='none'&&today()>D.expiry;
+  var st=el('div','status');card.appendChild(st);
+  if(done){card.className='card bad';st.textContent=L.alreadyRedeemed+' '+when(done);}
+  else if(expired){card.className='card warn';st.textContent=L.expiredOn+' '+D.expiryDate;}
+  else{card.className='card ok';st.textContent=L.valid;}
+  var dl=el('dl');card.appendChild(dl);
+  row(dl,L.code,v.code);row(dl,L.value,D.valueLine);row(dl,L.to,v.to);row(dl,L.from,v.from);row(dl,L.expires,D.expiryLine);
+  var acts=el('div','acts');card.appendChild(acts);
+  if(!done){var b=el('button',0,expired?L.redeemAnyway:L.redeem);b.type='button';b.onclick=function(){var mm=load();mm[norm(v.code)]=new Date().toISOString();save(mm);list();show();var ok=el('div','status',L.justRedeemed);ok.style.marginTop='8px';$('result').appendChild(ok);};acts.appendChild(b);}
+  else{var u=el('button','quiet',L.undo);u.type='button';u.onclick=function(){var mm=load();delete mm[norm(v.code)];save(mm);list();show();};acts.appendChild(u);}
+}
+function list(){
+  var m=load(),ul=$('done');ul.textContent='';
+  var rows=D.vouchers.filter(function(v){return m[norm(v.code)];}).sort(function(a,b){return m[norm(b.code)]<m[norm(a.code)]?-1:1;});
+  rows.forEach(function(v){var li=el('li');li.appendChild(el('code',0,v.code));li.appendChild(el('span',0,(v.to?v.to+' · ':'')+when(m[norm(v.code)])));ul.appendChild(li);});
+  if(!rows.length){var li=el('li');li.appendChild(el('span',0,L.nothingYet));ul.appendChild(li);}
+  $('count').textContent=L.progress.replace('{n}',rows.length).replace('{total}',D.vouchers.length);
+  $('fill').style.width=(100*rows.length/D.vouchers.length)+'%';
+}
+function cell(s){s=String(s==null?'':s);if(/^[=+\-@\t\r]/.test(s))s="'"+s;return /[",\n\r;]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s;}
+function exportCsv(){
+  var m=load(),out=[['number','code','recipient','from','value','redeemed_at']];
+  D.vouchers.forEach(function(v){var t=m[norm(v.code)];if(t)out.push([v.n,v.code,v.to,v.from,D.valueLine,t]);});
+  var text='\uFEFF'+out.map(function(r){return r.map(cell).join(',');}).join('\r\n')+'\r\n';
+  var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'text/csv;charset=utf-8'}));a.download='redeemed.csv';document.body.appendChild(a);a.click();a.remove();
+}
+$('form').addEventListener('submit',function(e){e.preventDefault();show();});
+var lens={};D.vouchers.forEach(function(v){lens[norm(v.code).length]=1;});
+$('code').addEventListener('input',function(){if(lens[norm(this.value).length])show();else $('result').textContent='';});
+$('clear').onclick=function(){$('code').value='';$('result').textContent='';$('code').focus();};
+$('export').onclick=exportCsv;
+$('reset').onclick=function(){if(confirm(L.resetConfirm)){save({});list();show();}};
+if(!store){$('nostore').hidden=false;}
+list();$('code').focus();
+})();</script>
+</body>
+</html>

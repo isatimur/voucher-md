@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voucher · Make gift vouchers with unique codes for your shop, café or studio, and keep a list of who redeemed what.</title>
+<meta name="description" content="Make gift vouchers with unique codes for your shop, café or studio, and keep a list of who redeemed what. An open-source agent skill and zero-dependency Node CLI: voucher-md.">
+<link rel="canonical" href="https://isatimur.github.io/voucher-md/">
+<meta name="theme-color" content="#0e1430">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Voucher">
+<meta property="og:description" content="Make gift vouchers with unique codes for your shop, café or studio, and keep a list of who redeemed what.">
+<meta property="og:url" content="https://isatimur.github.io/voucher-md/">
+<meta property="og:image" content="https://isatimur.github.io/voucher-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Voucher: gift vouchers with unique codes, shown as a foil voucher, a kraft voucher and a bright voucher">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="hero-shell">
+  <header class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="voucher-md home"><i aria-hidden="true"></i>voucher-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#box">What you get</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/voucher-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Voucher · open-source agent skill</p>
+        <h1>Make gift vouchers with <em>unique codes</em> for your shop, café or studio, and keep a list of who redeemed what.</h1>
+        <p class="lede">Tell your coding agent about your shop. It writes the vouchers, the sheets to cut, the envelope cards, a register and a till page that works offline.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="https://github.com/isatimur/voucher-md">Read the source</a>
+        </div>
+        <p class="one-liner"><code>npx github:isatimur/voucher-md render voucher.json --out-dir vouchers</code></p>
+      </div>
+      <div class="fan">
+        <a href="examples/yasmine-bakery.html"><img src="shots/foil-dl.jpg" width="1588" height="750" alt="A boutique foil voucher for an Arabic bakery: gold value on a bottle-green card with a QR code and a tear-off stub"></a>
+        <a href="examples/marginalia-books.html"><img src="shots/kraft-dl.jpg" width="1588" height="750" alt="A kraft paper voucher for a bookshop café: a green rubber-stamp value of 25 dollars, a handwritten message and a QR code"></a>
+        <a href="examples/boulder-barn.html"><img src="shots/bright-dl.jpg" width="1588" height="750" alt="A bright yellow and blue voucher for a climbing gym: 20 percent off on a tilted sticker"></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">How it works</p>
+        <h2 id="how-title">Three steps, no design work.</h2>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>Tell your agent</h3>
+          <p>Say what you sell and what the voucher is worth: an amount, a percentage off, or a named experience. Give the expiry date and your own terms.</p>
+          <p class="ask">“Make 12 gift vouchers for my pottery studio. One wheel-throwing class each, valid until June.”</p>
+        </li>
+        <li>
+          <h3>Pick a look</h3>
+          <p>The agent writes a small JSON file, checks it, and shows three themes side by side. You choose. It makes every code and every file.</p>
+        </li>
+        <li>
+          <h3>Print and redeem</h3>
+          <p>Print the sheets, cut along the marks, hand them out. At the counter, open the till page, type the code and mark it redeemed.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="box" class="box" aria-labelledby="box-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">What you get</p>
+        <h2 id="box-title">One command, a whole voucher desk.</h2>
+        <p>Every image here is real output, taken in a browser from the files the engine wrote.</p>
+      </div>
+      <div class="bento">
+        <article class="tile t-sheet">
+          <figure><a href="examples/marginalia-books-sheet.html"><img src="shots/sheet.jpg" width="1632" height="2112" loading="lazy" alt="A US Letter sheet with four kraft vouchers and cut marks in the margins"></a></figure>
+          <div><h3>Sheets with cut marks</h3><p>Three DL or four A6 vouchers to a sheet, on A4 or Letter. Print, cut, done.</p></div>
+        </article>
+        <article class="tile t-a6">
+          <figure><img src="shots/calm-a6.jpg" width="794" height="1120" loading="lazy" alt="A calm spa voucher in Portuguese on A6, with a rounded tear-off stub at the foot"></figure>
+          <div><h3>DL and A6, with a stub</h3><p>Tear the stub off at the till. It keeps the code and a tick box.</p></div>
+        </article>
+        <article class="tile t-till">
+          <figure><a href="examples/kiln-and-clay-till.html"><img src="shots/till.jpg" width="1040" height="1520" loading="lazy" alt="The till page: a code typed in, a green panel that says valid and not redeemed yet, and a list of one redeemed voucher"></a></figure>
+          <div><h3>An offline till page</h3><p>One file. Type a code, see the value and the recipient, mark it redeemed. It works without a network, and it warns about unknown, used or expired codes. Try the live demo.</p></div>
+        </article>
+        <article class="tile t-ins">
+          <figure><img src="shots/inserts.jpg" width="1588" height="2246" loading="lazy" alt="A sheet of small envelope inserts in the spa theme, each with a short message and the shop address"></figure>
+          <div><h3>Gift-envelope inserts</h3><p>A small card with the message, eight to a sheet.</p></div>
+        </article>
+        <article class="tile t-reg">
+          <figure><a href="examples/kiln-and-clay-register.html"><img src="shots/register.jpg" width="2248" height="1588" loading="lazy" alt="A printable redemption register: a table with a tick box, number, code, recipient, from, value, date and staff columns"></a></figure>
+          <div><h3>A redemption register</h3><p>The same list as a CSV for your spreadsheet and as a printable table with tick boxes.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="codes" aria-labelledby="codes-title">
+    <div class="wrap codes-grid">
+      <div>
+        <p class="kicker">Codes</p>
+        <h2 id="codes-title">Every voucher gets its own code.</h2>
+        <div class="code-demo" style="margin-top:28px">
+          <p class="code-line" aria-label="Example code KILN, 8EHT, QPTR, 8C6N"><span class="cp">KILN</span><span class="cr">8EHT</span><span class="cr">QPTR</span><span class="cc">8C6N</span></p>
+          <ul class="legend">
+            <li><b>KILN</b> is your prefix.</li>
+            <li><b>8EHT QPTR</b> is random, made from a seed. No look-alike letters: no 0, 1, I or O.</li>
+            <li><b>8C6N</b> is a check made with your secret, using HMAC-SHA-256.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="honest">
+        <h3>What the check does, and what it does not</h3>
+        <p>It lets you verify that your shop issued a code. Run <code>verify</code> with your secret and a forged code fails.</p>
+        <p>It does not stop copying. A photo of a voucher carries the same code. The redeemed mark in the till is what stops a second use.</p>
+        <p>Your terms and expiry wording print exactly as you write them. The tool adds no legal text. Gift-card rules differ by country, so check what yours require.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes" class="on-paper" aria-labelledby="themes-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Themes</p>
+        <h2 id="themes-title">Five looks. Each has its own type and layout.</h2>
+        <p>Any theme works for any shop and any language. Open one to see the full page.</p>
+      </div>
+      <div class="themes">
+        <figure><a href="examples/yasmine-bakery.html"><img src="shots/foil-a6.jpg" width="794" height="1120" loading="lazy" alt="Boutique foil theme on A6: gold lettering on a bottle-green card with a double frame, in Arabic"></a><figcaption><b>foil</b>Boutique. Gold on bottle green, a Didone face.</figcaption></figure>
+        <figure><a href="examples/marginalia-books.html"><img src="shots/kraft-a6.jpg" width="794" height="1120" loading="lazy" alt="Café kraft theme on A6: brown paper, a green stamp for the value and a handwritten message"></a><figcaption><b>kraft</b>Café. Packing paper and a rubber stamp.</figcaption></figure>
+        <figure><a href="examples/agua-mansa-spa.html"><img src="shots/calm-a6.jpg" width="794" height="1120" loading="lazy" alt="Spa calm theme on A6: mist green with water ripples and light type"></a><figcaption><b>calm</b>Spa. Mist green, ripples, light type.</figcaption></figure>
+        <figure><a href="examples/boulder-barn.html"><img src="shots/bright-a6.jpg" width="794" height="1120" loading="lazy" alt="Kids' activity bright theme on A6: yellow and cobalt with a tilted value sticker and thick outlines"></a><figcaption><b>bright</b>Kids' activities. Stickers and fat type.</figcaption></figure>
+        <figure><a href="examples/kiln-and-clay.html"><img src="shots/gallery-a6.jpg" width="794" height="1120" loading="lazy" alt="Gallery minimal theme on A6: white page, black hairlines and one red dot"></a><figcaption><b>gallery</b>Minimal. Hairlines and one red dot.</figcaption></figure>
+      </div>
+      <div class="themes-dl">
+        <a href="examples/kiln-and-clay.html"><img src="shots/gallery-dl.jpg" width="1588" height="750" loading="lazy" alt="Gallery minimal voucher on DL for a pottery studio: One wheel-throwing class, with a message and a QR code"></a>
+        <a href="examples/agua-mansa-spa.html"><img src="shots/calm-dl.jpg" width="1588" height="750" loading="lazy" alt="Spa calm voucher on DL in Portuguese: 60 euros for a massage or a facial"></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="examples" class="on-paper" aria-labelledby="examples-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Examples</p>
+        <h2 id="examples-title">Five made-up shops. Open any.</h2>
+        <p>The businesses and people are invented. The codes use a public demo secret, so they are samples.</p>
+      </div>
+      <div class="ex">
+        <article><p class="meta">Pottery studio · English · experience</p><h3>Kiln &amp; Clay Studio</h3><p>One wheel-throwing class, with a name and a message on each voucher.</p><p class="links"><a href="examples/kiln-and-clay.html">Vouchers</a><a href="examples/kiln-and-clay-sheet.html">Sheet</a><a href="examples/kiln-and-clay-till.html">Till</a><a href="examples/kiln-and-clay-register.html">Register</a></p></article>
+        <article><p class="meta">Bookshop café · US English · amount</p><h3>Marginalia Books &amp; Coffee</h3><p>25 dollars, no expiry, recipients read from a CSV file.</p><p class="links"><a href="examples/marginalia-books.html">Vouchers</a><a href="examples/marginalia-books-sheet.html">Sheet</a><a href="examples/marginalia-books-till.html">Till</a><a href="examples/marginalia-books-register.html">Register</a></p></article>
+        <article><p class="meta">Spa · Portuguese · amount</p><h3>Spa Água Mansa</h3><p>60 euros. All labels in Portuguese, dates and money in the Portuguese style.</p><p class="links"><a href="examples/agua-mansa-spa.html">Vouchers</a><a href="examples/agua-mansa-spa-sheet.html">Sheet</a><a href="examples/agua-mansa-spa-till.html">Till</a><a href="examples/agua-mansa-spa-register.html">Register</a></p></article>
+        <article><p class="meta">Climbing gym · English · percent off</p><h3>Boulder Barn Climbing</h3><p>20 percent off a junior pass. Twelve blank vouchers with no names.</p><p class="links"><a href="examples/boulder-barn.html">Vouchers</a><a href="examples/boulder-barn-sheet.html">Sheet</a><a href="examples/boulder-barn-till.html">Till</a><a href="examples/boulder-barn-register.html">Register</a></p></article>
+        <article><p class="meta">Bakery · Arabic · amount</p><h3>فرن الياسمين</h3><p>100 dirhams. Right to left, with Arabic labels, dates and a foil theme.</p><p class="links"><a href="examples/yasmine-bakery.html">Vouchers</a><a href="examples/yasmine-bakery-sheet.html">Sheet</a><a href="examples/yasmine-bakery-till.html">Till</a><a href="examples/yasmine-bakery-register.html">Register</a></p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" class="on-paper" aria-labelledby="install-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Install</p>
+        <h2 id="install-title">Pick the way you work.</h2>
+      </div>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/voucher-md
+/plugin install voucher-md@voucher-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/voucher-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/voucher-md render voucher.json --out-dir vouchers</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. The CLI makes a secret for you and saves it as secret.txt. Keep that file and the output folder private.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark"><i aria-hidden="true"></i>voucher-md</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/voucher-md">Source on GitHub</a>. The QR encoder comes from <a href="https://github.com/isatimur/menu-md">menu-md</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

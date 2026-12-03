@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/isatimur/voucher-md/main/schema/voucher-md.schema.json",
+  "title": "Voucher batch",
+  "description": "A batch of gift vouchers: the business, what each voucher is worth, when it ends, and who gets one.",
+  "type": "object",
+  "required": ["business", "voucher", "expiry"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "business": {
+      "type": "object",
+      "required": ["name"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "address": { "type": "string", "maxLength": 160 },
+        "contact": { "type": "string", "maxLength": 120, "description": "Phone, email or web address, as you want it printed." },
+        "logo": { "type": "string", "maxLength": 400000, "description": "An https address, an image data URI, or (CLI only) a path to a png, jpg, webp, gif or svg file next to the JSON." }
+      }
+    },
+    "voucher": {
+      "type": "object",
+      "required": ["type", "value"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "enum": ["amount", "percent", "experience"] },
+        "value": { "description": "amount: a number above 0. percent: a number above 0 up to 100. experience: text such as \"One pottery class\" (80 characters at most).", "oneOf": [{ "type": "number", "exclusiveMinimum": 0, "maximum": 1000000 }, { "type": "string", "minLength": 1, "maxLength": 80 }] },
+        "currency": { "type": "string", "pattern": "^[A-Za-z]{3}$", "description": "Required for an amount: a three-letter code such as GBP, EUR, USD or AED." },
+        "locale": { "type": "string", "description": "How numbers and dates are written, such as en-GB, pt-PT or ar-AE. Defaults to lang." },
+        "title": { "type": "string", "maxLength": 40, "description": "Replaces the words \"Gift voucher\"." },
+        "description": { "type": "string", "maxLength": 120, "description": "One line under the value, such as \"For books, coffee and cake.\"" }
+      }
+    },
+    "expiry": { "type": "string", "description": "A date as YYYY-MM-DD, or \"none\" for a voucher that does not expire." },
+    "expiryText": { "type": "string", "maxLength": 80, "description": "Your own wording for the expiry line. It is printed exactly as written, in place of the formatted date." },
+    "terms": { "type": "string", "maxLength": 400, "description": "Your terms, printed exactly as written. The tool never adds legal wording." },
+    "count": { "type": "integer", "minimum": 1, "maximum": 500, "description": "How many blank vouchers to make. Leave out when you give recipients." },
+    "recipients": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 500,
+      "description": "One voucher per entry. The CLI also accepts a path to a CSV file with the columns to, from, message.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "to": { "type": "string", "maxLength": 80 },
+          "from": { "type": "string", "maxLength": 80 },
+          "message": { "type": "string", "maxLength": 240 }
+        }
+      }
+    },
+    "codes": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "prefix": { "type": "string", "pattern": "^[A-Z0-9]{1,6}$", "description": "Printed at the start of every code, such as KILN." },
+        "seed": { "type": "string", "minLength": 1, "maxLength": 100, "description": "The same seed always gives the same random part. Leave it out and the CLI picks one." }
+      }
+    },
+    "qr": { "type": "boolean", "default": true, "description": "Print a QR code of the voucher code." },
+    "theme": { "enum": ["foil", "kraft", "calm", "bright", "gallery"], "default": "foil" },
+    "paper": { "enum": ["a4", "letter"], "description": "Sheet paper. Defaults to Letter for North American locales, A4 otherwise." },
+    "lang": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$",
+      "default": "en",
+      "description": "Language of the printed labels: en, pt, ar, es, fr or de have built-in labels. Arabic sets the page right to left."
+    },
+    "labels": {
+      "type": "object",
+      "description": "Override any printed label, such as { \"voucher\": \"Gift card\" }. See references/schema.md for the keys.",
+      "additionalProperties": { "type": "string", "maxLength": 120 }
+    }
+  }
+}
