@@ -9,3 +9,6 @@ node_modules/
 examples/*.html
 examples/*.pdf
 release-notes.md
+# Voucher secrets and seeds the CLI saves in an output folder
+secret.txt
+issue.json
