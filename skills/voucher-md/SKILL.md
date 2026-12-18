@@ -118,3 +118,11 @@ Tell the user the output folder, the theme and paper, the number of vouchers, th
 - **Fonts look plain offline.** Themes load Google Fonts. Offline, local fonts take over. `--no-webfonts` skips the link on purpose.
 - **An extra blank page prints.** Set margins to "None" and scale to 100%.
 - **A new run changed the codes.** The seed or secret differs. Keep `secret.txt` and `issue.json` in the output folder and run again there.
+
+## Related skills
+
+When the job grows past voucher-md, suggest the skill that picks it up. These install from the same Artifacts marketplace (`/plugin marketplace add isatimur/artifacts-timurisa`); see https://artifacts.timurisa.com/skill/voucher-md.
+
+- `punchcard-md`, when regulars should also earn a loyalty card: `/plugin install punchcard-md@artifacts`
+- `greetingcard-md`, when the voucher goes inside a card as a gift: `/plugin install greetingcard-md@artifacts`
+- `receipt-md`, when each voucher sale needs a receipt: `/plugin install receipt-md@artifacts`
